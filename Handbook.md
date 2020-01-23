@@ -9,3 +9,11 @@
 
 ***
 ### 1. squeeze your cloudshell (philosophy)
+
+
+***
+### 2. start from scratch
+
+
+***
+### 3. requirements
