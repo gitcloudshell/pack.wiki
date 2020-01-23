@@ -1,6 +1,5 @@
 ![](https://github.com/gitcloudshell/pack/blob/master/img/ECI-book.png)
 
-## Index
 1. squeeze your cloudshell (philosophy)
 2. start from scratch
 3. requirements
