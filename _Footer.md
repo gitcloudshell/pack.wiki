@@ -1,1 +1,0 @@
-![](https://pngimage.net/wp-content/uploads/2018/06/footer-png.png)
