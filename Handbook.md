@@ -1,4 +1,4 @@
-# Welcome to the "Pack Handbook"
+![](https://github.com/gitcloudshell/pack/blob/master/img/ECI-book.png)
 
 ## Index
 1. squeeze your cloudshell (philosophy)
